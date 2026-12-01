@@ -20,6 +20,8 @@
 
 O núcleo pode ser adotado diretamente ou combinado com HUB organizacional e métodos especializados explicitamente aplicáveis. [Knowledge](docs/08-APLICACAO-E-EVOLUCAO.md) preserva aprendizados; [Skills](skills/README.md) apoia seleção humana de abordagens; [Tools](tools/README.md) orienta consumo governado de ferramentas. Essas capacidades não são camadas obrigatórias nem conferem autoridade. Os [Satélites](docs/03-PAPEIS-E-RESPONSABILIDADES.md#satélites) são unidades profissionais adaptáveis, propostas pelo agente e homologadas pelo responsável, que compartilham fontes canônicas do próprio projeto e trabalham incrementalmente. Consulte [papéis e composição](docs/03-PAPEIS-E-RESPONSABILIDADES.md).
 
+**Evolução CONT-001:** implementação documental candidata de segmentação por blocos significativos, pendente de homologação e integração. A revisão anterior permanece vigente até a decisão competente. [Registro e critérios](proposals/008-CONT-001-SEGMENTACAO-DE-CHATS.md).
+
 ## Neutralidade e isolamento de contexto — ISO-001
 
 O ÓRBITA fornece método, instruções genéricas, templates e referências profissionais independentes. Não fornece contexto de projetos de terceiros ou do mantenedor, ainda que anonimizado, nem exige acesso a repositórios externos de projetos. Novo projeto começa com identidade, requisitos, decisões, backlog e Knowledge próprios; Knowledge inicial vazio. HUB, métodos, perfis, ferramentas e fontes externas só são incorporados por escolha explícita do responsável daquele projeto, no escopo definido. Não consultar memória, chats, arquivos, integrações ou repositórios de outros projetos para fundamentar decisões sem autorização própria. Não importar contexto por associação de conta, titular, organização ou semelhança. [Regra de isolamento](docs/12-SEGURANCA-E-INTEGRIDADE.md).
@@ -191,6 +193,8 @@ flowchart LR
 10. Se houver tarefa humana no encaminhamento de uma resposta, o agente deve **terminar com `AÇÃO SUA`** e o resumo do que cabe ao responsável; sem tarefa humana, não incluir esse bloco. [Contrato COM-001](onboarding/CONTRATO-DE-TRABALHO.md).
 11. Explicar humanamente o significado e as consequências da resposta, antes dos detalhes quando necessário (COM-002). Investigar proativamente abordagens profissionais pertinentes, inclusive além do catálogo Skills, sem burocratizar passos rotineiros. [Contrato](onboarding/CONTRATO-DE-TRABALHO.md) e [Skills](docs/08-APLICACAO-E-EVOLUCAO.md).
 
+12. [CONT-001](docs/07-IA-NO-METODO.md#cont-001--continuidade-por-blocos-de-trabalho): na revisão candidata, concluir cada bloco significativo com checkpoint e handoff; iniciar o próximo em novo chat do mesmo projeto, sem fragmentar tarefas nem criar novos gates.
+
 ## Anti-padrões
 
 O método foi desenhado para reduzir alguns padrões que podem comprometer clareza, rastreabilidade e controle no desenvolvimento assistido por IA:
@@ -255,7 +259,7 @@ Necessidades identificadas para evolução futura deste repositório.
 
 | ID | Tipo | Item | Prioridade | Origem | Status |
 | --- | --- | --- | --- | --- | --- |
-| — | — | Nenhum item ativo registrado | — | — | — |
+| CONT-001 | Refinamento metodológico | Segmentação por blocos e handoff obrigatório | Alta | Decisão do responsável | Candidata; homologação pendente |
 
 ## Knowledge
 

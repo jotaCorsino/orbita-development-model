@@ -309,7 +309,7 @@ Quando uma decisão de chat se tornar relevante para o futuro do projeto, regist
 
 ---
 
-Manter um chat por iniciativa enquanto contexto suficiente, sem criar um por etapa. Novo chat por nova iniciativa, isolamento ou necessidade real de continuidade. Recuperar seletivamente estado, autorização, ref, gate e pendência; handoff conforme [docs 07](../docs/07-IA-NO-METODO.md), preservando trabalho não publicado.
+Aplicar CONT-001: um chat de coordenação por bloco significativo planejado; ao concluir seu escopo, reconciliar registros, entregar checkpoint, título e prompt de continuidade e iniciar o próximo bloco em novo chat do mesmo projeto. Não dividir microetapas nem criar gates adicionais. A troca não altera autorização ou homologação; preservar trabalho não publicado, recuperar seletivamente o estado e aplicar COM-001 se a abertura depender do responsável. Nova iniciativa, isolamento ou necessidade real de continuidade também justificam troca. [CONT-001](../docs/07-IA-NO-METODO.md#cont-001--continuidade-por-blocos-de-trabalho).
 
 ### COM-001 — Regra absoluta de encerramento: `AÇÃO SUA`
 

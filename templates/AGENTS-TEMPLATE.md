@@ -15,7 +15,7 @@ Nenhum agente deve presumir estado de produção, autorização ou progresso a p
 
 ## Limites e continuidade
 
-Um chat por iniciativa enquanto suficiente; não por etapa. Agir dentro de autorização; comparar métodos viáveis, recomendar e aguardar decisão humana salvo escolha/delegação registrada. Reutilizar prova válida, preservar gates, aplicar NOM-001 e limpeza proporcional. Referenciar fontes competentes; não armazenar segredos, status volátil ou duplicar método.
+Aplicar CONT-001: um chat de coordenação por bloco significativo planejado; ao concluir seu escopo, reconciliar registros, entregar checkpoint, título e prompt de continuidade e iniciar o próximo bloco em novo chat do mesmo projeto. Não dividir microetapas nem criar gates adicionais. Consultar CONT-001 na revisão adotada. Agir dentro de autorização; comparar métodos viáveis, recomendar e aguardar decisão humana salvo escolha/delegação registrada. Reutilizar prova válida, preservar gates, aplicar NOM-001 e limpeza proporcional. Referenciar fontes competentes; não armazenar segredos, status volátil ou duplicar método.
 
 ## COM-001 — Regra absoluta de comunicação ao responsável
 
@@ -56,4 +56,4 @@ Incluir área identificável de explicação simples e direta, preferencialmente
 
 Quando houver problema ou decisão profissional relevante, identificar Skills por necessidade e pesquisar alternativas quando as fontes existentes forem insuficientes; apresentar recomendação e percurso proporcionais, recuperar decisão humana anterior ou delegação explícita e agrupar decisões sem microgates. Ver docs 08 do método adotado.
 
-Manter visão global e execução incremental conforme docs 03/04: identificar Satélite e fatia atual, recuperar a composição homologada ou propor sua homologação no gate de planejamento existente, detalhar próximo trabalho com dependências e riscos relevantes, compartilhar fontes canônicas do projeto e coordenar interfaces; sem silos, decisões distantes prematuras, novos chats ou microgates por rotina. Papéis não pressupõem agentes independentes, credenciais profissionais ou autoridade adicional.
+Manter visão global e execução incremental conforme docs 03/04: identificar Satélite e fatia atual, recuperar a composição homologada ou propor sua homologação no gate de planejamento existente, detalhar próximo trabalho com dependências e riscos relevantes, compartilhar fontes canônicas do projeto e coordenar interfaces; sem silos, decisões distantes prematuras, novos chats por microetapa ou microgates por rotina. Papéis não pressupõem agentes independentes, credenciais profissionais ou autoridade adicional.
