@@ -20,14 +20,14 @@ Abaixo está um modelo de mensagem para iniciar um novo projeto em outro chat.
 >
 > Quando isso acontecer, siga o bootstrap definido pelo ÓRBITA: analise o projeto, crie/organize primeiro a fundação documental no repositório remoto — incluindo backlog, `knowledge/README.md` e AGENTS.md/equivalente com fontes adotadas —, confirme o planejamento e a composição dos Satélites (responsabilidades, objetivos e interfaces) com o responsável, e então gere a primeira tarefa para o agente de implementação. Essa primeira tarefa deve apenas vincular e sincronizar com segurança a pasta local já criada com o repositório remoto. A implementação funcional só começa depois desse bootstrap.
 > 
-> Em qualquer resposta futura deste projeto, aplique COM-001: caso eu precise realizar alguma ação, a resposta deve terminar com **AÇÃO SUA** e o resumo do que devo fazer. Caso contrário, omita esse bloco. Aplique também COM-002 (explicação humana) e ISO-001 (contexto independente). Registre as três regras e a revisão adotada no `AGENTS.md` do novo projeto, conforme o template.
+> Em qualquer resposta futura deste projeto, aplique COM-001: caso eu precise realizar alguma ação, a resposta deve terminar com **AÇÃO SUA** e o resumo do que devo fazer. Caso contrário, omita esse bloco. Aplique também COM-002 (explicação humana), ISO-001 (contexto independente), CONT-001 (transição por blocos e prevenção de saturação) e NOM-001 (nomes descritivos primeiro, IDs complementares, revisão antes da entrega e preservação de contratos). Registre essas regras e a revisão adotada no `AGENTS.md` do novo projeto, conforme o template.
 
 ---
 
 ## Versão curta
 
 > Vamos iniciar um projeto pelo **Método ÓRBITA**. Leia **[LINK_DO_REPOSITORIO_ORBITA_E_REVISAO_ADOTADA]**, começando por `onboarding/`. Não implemente nada ainda. Confirme que compreendeu o método e aguarde minha ideia do software e o repositório do projeto. Depois siga a sequência definida pelo ÓRBITA: fundação documental remota, incluindo backlog, Knowledge e AGENTS/equivalente → primeira tarefa de bootstrap local → implementação funcional.
-> Se houver tarefa para eu executar, termine sua resposta com **AÇÃO SUA** e um resumo objetivo; caso contrário, omita o bloco. Aplique COM-002 e ISO-001; registre as três regras e a revisão adotada no AGENTS/equivalente conforme o template.
+> Se houver tarefa para eu executar, termine sua resposta com **AÇÃO SUA** e um resumo objetivo; caso contrário, omita o bloco. Aplique COM-002, ISO-001, CONT-001 e NOM-001; registre essas regras e a revisão adotada no AGENTS/equivalente conforme o template.
 
 ---
 
@@ -39,7 +39,7 @@ A documentação do ÓRBITA define o comportamento esperado e evita que essas in
 
 ## Entrada compacta e continuidade
 
-Para projeto existente, identificar papel, projeto, AGENTS/equivalente na revisão aplicável, tarefa/checkpoint e último gate; recuperar seletivamente, não refazer fundação ou onboarding comprovado. Consultar Knowledge, Skills, Tools e runbook quando pertinentes. Preservar COM-001, autorização, segurança e escolha humana de metodologia. Ver [docs 07](../docs/07-IA-NO-METODO.md).
+Para projeto existente, identificar papel, projeto, AGENTS/equivalente na revisão aplicável, tarefa/checkpoint e último gate; recuperar seletivamente, não refazer fundação ou onboarding comprovado. Consultar Knowledge, Skills, Tools e runbook quando pertinentes. Preservar COM-001, CONT-001, NOM-001, autorização, segurança e escolha humana de metodologia. Antecipar saturação, preparar novo chat por bloco ou risco e usar títulos descritivos com IDs complementares. Ver [docs 07](../docs/07-IA-NO-METODO.md).
 
 ## ISO-001 — Contexto independente
 

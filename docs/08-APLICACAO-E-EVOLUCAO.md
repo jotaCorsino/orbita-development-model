@@ -189,7 +189,21 @@ Knowledge de projeto pertence ao contexto que o produziu. HUB ou método especia
 
 ## NOM-001 — Nomenclatura humanizada
 
-Todo nome criado por agente deve ser legível, simples, descritivo e consistente. Nome humano comunica finalidade; ID lógico preserva rastreio/unicidade; slug/símbolo técnico respeita tecnologia; hash/tag/revisão identifica versão. ID complementa título, não o substitui. Exemplos: `03-requisitos-funcionais.md`, `feat/revisao-de-interface`, `fix: corrige navegação lateral`, “UX-003 — Revisão da interface”, `verificar-integridade.sh`, `catalogo-homologacao`, `catalogo-pre-migracao-20261126T140000Z.sqlite`, `FiltroCategorias` e `validarAcesso`. Aplicar a arquivos, pastas, etapas/subetapas, tarefas, chats, branches, commits, PRs, scripts, backups, ambientes, releases, componentes, funções, variáveis, Skills, Tools e Knowledge. Não impor IDs a tudo, nem renumerar histórico; respeitar idioma, siglas consagradas, convenções de framework, caminhos, API, nomes obrigatórios, IDs de banco e variáveis locais inequívocas. Não incluir segredos ou dado pessoal desnecessário.
+**Regra obrigatória para toda nomeação criada pelo agente:** usar nome legível, simples, descritivo, consistente e adequado ao público e ao idioma do projeto. A finalidade deve ser compreensível sem consultar tabela de códigos ou histórico do trabalho. Em títulos, mensagens, relatórios, painéis, planos e demais superfícies humanas, apresentar primeiro o nome descritivo; ID lógico, versão, hash ou outro identificador entram como complemento quando necessários. Não usar códigos isolados, cadeias de siglas, hierarquias alfanuméricas ou numeração como substituto do significado. Não criar ID por rotina. IDs canônicos existentes permanecem válidos para busca e rastreabilidade.
+
+Aplicar a projetos, iniciativas, etapas/subetapas, tarefas, chats, documentos, arquivos, pastas, branches, commits, PRs, scripts, backups, ambientes, releases, pacotes, componentes, funções, variáveis, testes, Skills, Tools, Satélites, Knowledge e interfaces (menus, botões, campos, mensagens e rótulos). No código e nos caminhos, usar nomes semânticos compatíveis com convenções técnicas, idioma, tamanho e sintaxe locais; não impor tradução, espaços, acentos ou formato de título humano a símbolos de código. Respeitar siglas consagradas compreensíveis ao público, identificadores obrigatórios, números de versão, chaves de banco, contratos de API, URLs, nomes de framework e variáveis locais inequívocas. Não expor segredos ou dados pessoais desnecessários.
+
+| Superfície | Evitar | Preferir |
+|---|---|---|
+| Chat ou tarefa | “R3-G2-C4” | “Revisão da navegação do catálogo (UX-003)” |
+| Etapa | “G4” | “Validação de segurança” ou “Etapa 4 — Validação de segurança” |
+| Interface | “ACT-02” | “Salvar alterações” |
+| Arquivo/script | `script_04.sh` | `verificar-integridade.sh` |
+| Branch/commit | `feat/x04-r2` | `feat/revisao-de-interface` / `fix: corrige navegação lateral` |
+| Símbolo de código | `proc1()` | `validarAcesso()` |
+| Backup | `bkp07` | `catalogo-pre-migracao-20261126T140000Z.sqlite` |
+
+**Controle de entrega:** ao nomear um objeto, verificar se o nome explica o que ele é ou faz sem depender de decodificação; antes de apresentar a entrega, conferir proporcionalmente os nomes novos ou alterados, corrigir nomes inadequados sob a autorização existente e revisar referências e testes afetados. Se houver restrição técnica, preservar o identificador necessário e oferecer nome humano associado onde for possível; indicar limitação material, sem criar aprovação ou auditoria integral por rotina. O agente responde pela qualidade dos nomes que cria. A verificação integra o checklist final existente; não cria novo gate.
 
 Renomear legado apenas quando autorizado e necessário: confirmar identidade, dependentes, links/âncoras, imports, configurações, automação, ambientes, colisões/case e contratos. Preferir rótulo humano sem mudar identificador técnico se suficiente; preservar ID e origem→destino, testar referências e funcionamento. Não reescrever histórico nem renomear recursos operacionais por estética. [Convenções por categoria e exemplos](../proposals/007-08-DOCUMENTACAO-E-NOMENCLATURA.md) §2.
 

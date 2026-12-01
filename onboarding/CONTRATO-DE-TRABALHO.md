@@ -232,7 +232,7 @@ Hipóteses não verificadas não podem ser registradas como Knowledge Vigente. L
 
 A atualização de Knowledge deve seguir o mesmo fluxo Git/revisão da tarefa quando fizer parte do seu encerramento.
 
-Aplicar NOM-001 e fontes canônicas de [docs 08](../docs/08-APLICACAO-E-EVOLUCAO.md). Agrupar ações compatíveis sem cruzar gates, evitar tentativas cegas e procedimentos novos sem necessidade. Reutilizar prova apenas com predicado de validade da [governança](../docs/05-GOVERNANCA-E-HOMOLOGACAO.md); distinguir executado, reutilizado, não testado e N/A justificado.
+NOM-001: usar nomes descritivos primeiro, identificadores só como complemento quando úteis ou exigidos; revisar e corrigir nomes novos antes da entrega, preservar contratos técnicos e legado sem renomeação automática. [Regra e fontes canônicas](../docs/08-APLICACAO-E-EVOLUCAO.md#nom-001--nomenclatura-humanizada). Agrupar ações compatíveis sem cruzar gates, evitar tentativas cegas e procedimentos novos sem necessidade. Reutilizar prova apenas com predicado de validade da [governança](../docs/05-GOVERNANCA-E-HOMOLOGACAO.md); distinguir executado, reutilizado, não testado e N/A justificado.
 
 ## 6. Evidência de entrega
 

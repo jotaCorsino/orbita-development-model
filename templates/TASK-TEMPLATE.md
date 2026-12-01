@@ -1,4 +1,4 @@
-# [ID] — [Título humano]
+# [Título descritivo] ([ID, somente quando necessário])
 
 ## Identidade / base
 
