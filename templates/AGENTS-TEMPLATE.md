@@ -15,7 +15,7 @@ Nenhum agente deve presumir estado de produção, autorização ou progresso a p
 
 ## Limites e continuidade
 
-Aplicar CONT-001: um chat de coordenação por bloco significativo planejado; ao concluir seu escopo, reconciliar registros, entregar checkpoint, título e prompt de continuidade e iniciar o próximo bloco em novo chat do mesmo projeto. Não dividir microetapas nem criar gates adicionais. Consultar CONT-001 na revisão adotada. Agir dentro de autorização; comparar métodos viáveis, recomendar e aguardar decisão humana salvo escolha/delegação registrada. Reutilizar prova válida, preservar gates, aplicar NOM-001 e limpeza proporcional. Referenciar fontes competentes; não armazenar segredos, status volátil ou duplicar método.
+Aplicar CONT-001: um chat de coordenação por bloco significativo planejado; ao concluir seu escopo, reconciliar registros, entregar checkpoint, título e prompt de continuidade e iniciar o próximo bloco em novo chat do mesmo projeto. Não dividir microetapas nem criar gates adicionais. O agente deve antecipar risco de saturação e providenciar transição preventiva com checkpoint, título e prompt antes de perder contexto ou iniciar tarefa longa incompatível com a margem estimada; não esperar aviso ou interrupção. Consultar CONT-001 na revisão adotada. Agir dentro de autorização; comparar métodos viáveis, recomendar e aguardar decisão humana salvo escolha/delegação registrada. Reutilizar prova válida, preservar gates, aplicar NOM-001 e limpeza proporcional. Referenciar fontes competentes; não armazenar segredos, status volátil ou duplicar método.
 
 ## COM-001 — Regra absoluta de comunicação ao responsável
 

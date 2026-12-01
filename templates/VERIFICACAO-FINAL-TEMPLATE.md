@@ -48,10 +48,11 @@ Ele não cria novo estado no fluxo do ÓRBITA e não exige varredura integral do
 - [ ] exceções/falhas parciais registradas com responsável, risco e condição de saída;
 - [ ] sem PR adicional por ritual quando não há resíduo; mudança material retorna ao gate.
 
-## Continuidade — CONT-001 (se concluir bloco significativo)
+## Continuidade — CONT-001 (ao concluir bloco ou migrar preventivamente)
 
-- [ ] condição de saída do bloco e estado real comprovados; README/roadmap/registro reconciliados conforme aplicabilidade;
-- [ ] se houver próximo bloco, checkpoint proporcional, título legível e prompt de continuidade entregues; próximo bloco reservado a novo chat do mesmo projeto;
+- [ ] motivo da transição identificado (conclusão ou prevenção); estado real comprovado, sem declarar bloco incompleto concluído; README/roadmap/registro reconciliados conforme aplicabilidade;
+- [ ] risco de saturação considerado antes de trabalho longo; se houver risco material, checkpoint e prompt preparados antes da interrupção, sem inventar medição do limite;
+- [ ] se houver trabalho a continuar, checkpoint proporcional, título legível e prompt entregues; novo chat do mesmo projeto reservado ao próximo bloco ou à retomada do bloco incompleto;
 - [ ] nenhuma autorização ou homologação presumida, nenhum gate válido repetido; COM-001 se a abertura exigir ação humana.
 
 ## Verificação de comunicação — COM-001 e COM-002
