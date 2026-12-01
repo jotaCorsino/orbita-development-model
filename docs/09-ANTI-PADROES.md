@@ -144,4 +144,5 @@ Quanto mais desses anti-padrões aparecem ao mesmo tempo, maior a necessidade de
 - Catálogo como autorização: consultar Skills/Tools pertinentes, preservar escolha humana de metodologia, direitos, versão, acesso e gates.
 - Limpeza por aparência: classificar, preservar e verificar alvos; não descartar material por idade ou merge.
 - Status por inferência: pin, build, teste, homologação, merge e implantação não são equivalentes. Referenciar fonte competente e evidência.
-- Chat por microetapa: manter continuidade por iniciativa, handoff proporcional quando necessário.
+- Nomes que parecem códigos: títulos, rótulos e objetos novos devem comunicar finalidade; identificadores são complementos, não substitutos. Revisar antes da entrega e preservar contratos técnicos conforme [NOM-001](08-APLICACAO-E-EVOLUCAO.md#nom-001--nomenclatura-humanizada).
+- Chat por microetapa ou chat indefinido que mistura blocos: manter tarefas relacionadas no mesmo bloco e aplicar transição obrigatória com handoff proporcional conforme [CONT-001](07-IA-NO-METODO.md#cont-001--continuidade-por-blocos-de-trabalho).

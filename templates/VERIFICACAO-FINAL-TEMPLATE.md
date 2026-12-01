@@ -48,6 +48,19 @@ Ele não cria novo estado no fluxo do ÓRBITA e não exige varredura integral do
 - [ ] exceções/falhas parciais registradas com responsável, risco e condição de saída;
 - [ ] sem PR adicional por ritual quando não há resíduo; mudança material retorna ao gate.
 
+## Nomenclatura humanizada — NOM-001 (nomes novos ou alterados)
+
+- [ ] títulos, rótulos e nomes novos comunicam finalidade sem depender de códigos; nome humano primeiro, ID complementar quando pertinente;
+- [ ] nomes técnicos são semânticos e compatíveis com convenções e contratos; nomes inadequados criados na entrega foram corrigidos no escopo autorizado;
+- [ ] contratos/IDs legados preservados; referências e testes afetados verificados conforme risco, limitações materiais registradas.
+
+## Continuidade — CONT-001 (ao concluir bloco ou migrar preventivamente)
+
+- [ ] motivo da transição identificado (conclusão ou prevenção); estado real comprovado, sem declarar bloco incompleto concluído; README/roadmap/registro reconciliados conforme aplicabilidade;
+- [ ] risco de saturação considerado antes de trabalho longo; se houver risco material, checkpoint e prompt preparados antes da interrupção, sem inventar medição do limite;
+- [ ] se houver trabalho a continuar, checkpoint proporcional, título legível e prompt entregues; novo chat do mesmo projeto reservado ao próximo bloco ou à retomada do bloco incompleto;
+- [ ] nenhuma autorização ou homologação presumida, nenhum gate válido repetido; COM-001 se a abertura exigir ação humana.
+
 ## Verificação de comunicação — COM-001 e COM-002
 
 - [ ] COM-002: explicação humana identificável do retorno, significado e consequências/limitações pertinentes, sem duplicação desnecessária; COM-001 preservado por último se houver ação humana.

@@ -1,4 +1,4 @@
-# [ID] — [Título humano]
+# [Título descritivo] ([ID, somente quando necessário])
 
 ## Identidade / base
 
@@ -8,6 +8,8 @@
 - **Autorização / gate:** [decisão, escopo e referência]
 - **Fontes / dependências:** [requisitos, AGENTS/revisão, runbook e Skill/Tool selecionada quando pertinente]
 - **Etapa / Satélite / interfaces (quando pertinente):** [fatia atual, competência responsável, entradas e entregas compartilhadas; dependências que precisam estar resolvidas]
+
+- **Bloco de trabalho / condição de saída (quando aplicável):** [bloco significativo do plano existente; tarefas relacionadas; resultado verificável; próximo bloco se conhecido — CONT-001]
 
 ## Objetivo
 

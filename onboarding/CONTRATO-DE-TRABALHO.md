@@ -232,7 +232,7 @@ Hipóteses não verificadas não podem ser registradas como Knowledge Vigente. L
 
 A atualização de Knowledge deve seguir o mesmo fluxo Git/revisão da tarefa quando fizer parte do seu encerramento.
 
-Aplicar NOM-001 e fontes canônicas de [docs 08](../docs/08-APLICACAO-E-EVOLUCAO.md). Agrupar ações compatíveis sem cruzar gates, evitar tentativas cegas e procedimentos novos sem necessidade. Reutilizar prova apenas com predicado de validade da [governança](../docs/05-GOVERNANCA-E-HOMOLOGACAO.md); distinguir executado, reutilizado, não testado e N/A justificado.
+NOM-001: usar nomes descritivos primeiro, identificadores só como complemento quando úteis ou exigidos; revisar e corrigir nomes novos antes da entrega, preservar contratos técnicos e legado sem renomeação automática. [Regra e fontes canônicas](../docs/08-APLICACAO-E-EVOLUCAO.md#nom-001--nomenclatura-humanizada). Agrupar ações compatíveis sem cruzar gates, evitar tentativas cegas e procedimentos novos sem necessidade. Reutilizar prova apenas com predicado de validade da [governança](../docs/05-GOVERNANCA-E-HOMOLOGACAO.md); distinguir executado, reutilizado, não testado e N/A justificado.
 
 ## 6. Evidência de entrega
 
@@ -309,7 +309,7 @@ Quando uma decisão de chat se tornar relevante para o futuro do projeto, regist
 
 ---
 
-Manter um chat por iniciativa enquanto contexto suficiente, sem criar um por etapa. Novo chat por nova iniciativa, isolamento ou necessidade real de continuidade. Recuperar seletivamente estado, autorização, ref, gate e pendência; handoff conforme [docs 07](../docs/07-IA-NO-METODO.md), preservando trabalho não publicado.
+Aplicar CONT-001: um chat de coordenação por bloco significativo planejado; ao concluir seu escopo, reconciliar registros, entregar checkpoint, título e prompt de continuidade e iniciar o próximo bloco em novo chat do mesmo projeto. Não dividir microetapas nem criar gates adicionais. O agente deve antecipar risco de saturação e providenciar transição preventiva com checkpoint, título e prompt antes de perder contexto ou iniciar tarefa longa incompatível com a margem estimada; não esperar aviso ou interrupção. A troca não altera autorização ou homologação; preservar trabalho não publicado, recuperar seletivamente o estado e aplicar COM-001 se a abertura depender do responsável. Nova iniciativa, isolamento ou necessidade real de continuidade também justificam troca. [CONT-001](../docs/07-IA-NO-METODO.md#cont-001--continuidade-por-blocos-de-trabalho).
 
 ### COM-001 — Regra absoluta de encerramento: `AÇÃO SUA`
 

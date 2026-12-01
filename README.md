@@ -20,6 +20,8 @@
 
 O núcleo pode ser adotado diretamente ou combinado com HUB organizacional e métodos especializados explicitamente aplicáveis. [Knowledge](docs/08-APLICACAO-E-EVOLUCAO.md) preserva aprendizados; [Skills](skills/README.md) apoia seleção humana de abordagens; [Tools](tools/README.md) orienta consumo governado de ferramentas. Essas capacidades não são camadas obrigatórias nem conferem autoridade. Os [Satélites](docs/03-PAPEIS-E-RESPONSABILIDADES.md#satélites) são unidades profissionais adaptáveis, propostas pelo agente e homologadas pelo responsável, que compartilham fontes canônicas do próprio projeto e trabalham incrementalmente. Consulte [papéis e composição](docs/03-PAPEIS-E-RESPONSABILIDADES.md).
 
+**Evolução da continuidade entre chats e da nomenclatura humanizada (CONT-001 e NOM-001):** evolução documental homologada pelo responsável em 01/12/2026, com segmentação por blocos significativos, prevenção ativa de saturação e revisão obrigatória dos nomes novos ou alterados. Vigência no núcleo a partir da integração da [PR #58](https://github.com/jotaCorsino/orbita-development-model/pull/58) à `main`; adoção em consumidores depende da revisão efetivamente adotada. Não constitui validação empírica dos agentes nem garantia de prevenção absoluta. [Registro e critérios](proposals/008-CONT-001-SEGMENTACAO-DE-CHATS.md).
+
 ## Neutralidade e isolamento de contexto — ISO-001
 
 O ÓRBITA fornece método, instruções genéricas, templates e referências profissionais independentes. Não fornece contexto de projetos de terceiros ou do mantenedor, ainda que anonimizado, nem exige acesso a repositórios externos de projetos. Novo projeto começa com identidade, requisitos, decisões, backlog e Knowledge próprios; Knowledge inicial vazio. HUB, métodos, perfis, ferramentas e fontes externas só são incorporados por escolha explícita do responsável daquele projeto, no escopo definido. Não consultar memória, chats, arquivos, integrações ou repositórios de outros projetos para fundamentar decisões sem autorização própria. Não importar contexto por associação de conta, titular, organização ou semelhança. [Regra de isolamento](docs/12-SEGURANCA-E-INTEGRIDADE.md).
@@ -191,6 +193,10 @@ flowchart LR
 10. Se houver tarefa humana no encaminhamento de uma resposta, o agente deve **terminar com `AÇÃO SUA`** e o resumo do que cabe ao responsável; sem tarefa humana, não incluir esse bloco. [Contrato COM-001](onboarding/CONTRATO-DE-TRABALHO.md).
 11. Explicar humanamente o significado e as consequências da resposta, antes dos detalhes quando necessário (COM-002). Investigar proativamente abordagens profissionais pertinentes, inclusive além do catálogo Skills, sem burocratizar passos rotineiros. [Contrato](onboarding/CONTRATO-DE-TRABALHO.md) e [Skills](docs/08-APLICACAO-E-EVOLUCAO.md).
 
+12. [Continuidade entre chats (CONT-001)](docs/07-IA-NO-METODO.md#cont-001--continuidade-por-blocos-de-trabalho): concluir cada bloco significativo com checkpoint e handoff; iniciar o próximo em novo chat do mesmo projeto ou migrar preventivamente antes de risco material de saturação, sem fragmentar tarefas nem criar novos gates.
+
+13. [Nomenclatura humanizada (NOM-001)](docs/08-APLICACAO-E-EVOLUCAO.md#nom-001--nomenclatura-humanizada): nomes descritivos primeiro, IDs complementares quando necessários, revisão proporcional dos nomes novos ou alterados antes da entrega e preservação dos contratos técnicos.
+
 ## Anti-padrões
 
 O método foi desenhado para reduzir alguns padrões que podem comprometer clareza, rastreabilidade e controle no desenvolvimento assistido por IA:
@@ -255,7 +261,8 @@ Necessidades identificadas para evolução futura deste repositório.
 
 | ID | Tipo | Item | Prioridade | Origem | Status |
 | --- | --- | --- | --- | --- | --- |
-| — | — | Nenhum item ativo registrado | — | — | — |
+| CONT-001 | Refinamento metodológico | Continuidade entre chats e prevenção de saturação | Alta | Decisão do responsável | Homologada documentalmente; integração PR #58 |
+| NOM-001 | Reforço de regra | Nomenclatura humanizada e revisão de nomes | Alta | Decisão do responsável | Homologada documentalmente; integração PR #58 |
 
 ## Knowledge
 
