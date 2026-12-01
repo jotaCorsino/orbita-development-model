@@ -20,7 +20,7 @@ O objetivo não é criar complexidade por antecipação. Cada nova camada deve s
 
 ## Continuidade entre chats e nomenclatura humanizada (CONT-001 e NOM-001)
 
-[Registro da evolução](proposals/008-CONT-001-SEGMENTACAO-DE-CHATS.md). Escopo autorizado: refinamento independente da continuidade, incluindo prevenção ativa de saturação e transição segura antes de trabalhos longos, e reforço da nomenclatura humanizada com revisão proporcional de nomes novos/alterados; implementação documental candidata nesta branch, homologação e integração pendentes. Critério de saída: coerência normativa, cenários fictícios de decisão e revisão humana. Não reabre ORB-EVO-001, não altera consumidores automaticamente nem declara maturidade ou release.
+[Registro da evolução](proposals/008-CONT-001-SEGMENTACAO-DE-CHATS.md). Escopo autorizado: refinamento independente da continuidade, incluindo prevenção ativa de saturação e transição segura antes de trabalhos longos, e reforço da nomenclatura humanizada com revisão proporcional de nomes novos/alterados; implementação documental conferida (10/10 verificações de consistência e 18 cenários fictícios especificados) e homologada pelo responsável em 01/12/2026 na revisão `00cd792651a573dd6bb827bee507624566e11bc4`, com integração autorizada pela PR #58. Vigência a partir da integração à `main`. Os cenários não constituem teste empírico dos agentes; adoção e verificação em consumidores são independentes. Não reabre ORB-EVO-001, não altera consumidores automaticamente nem declara maturidade ou release.
 
 ## v0.1 — Fundação
 

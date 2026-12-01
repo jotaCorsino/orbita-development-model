@@ -1,16 +1,16 @@
 # Continuidade entre chats e nomenclatura humanizada (CONT-001 e NOM-001)
 
-**Estado:** candidata documental; homologação e integração pendentes. **Base:** `a6a98884353a6df0eba77eb3c28c08c7848fa949`. **Autoridade:** evolução autorizada pelo responsável; homologação da revisão e merge permanecem gates distintos.
+**Estado:** homologada documentalmente em 01/12/2026; vigência no núcleo a partir da integração da PR #58 à `main`. **Base:** `a6a98884353a6df0eba77eb3c28c08c7848fa949`. **Revisão aceita:** `00cd792651a573dd6bb827bee507624566e11bc4`. **Autoridade:** responsável homologou as duas melhorias e autorizou a integração em resposta ao encaminhamento expresso de homologação e merge. Este registro ajusta somente estados documentais; não altera as regras aceitas.
 
 ## Objetivo e limites
 
-Refinar a continuidade homologada na ORB-EVO-001/05, preservando a decisão histórica e evitando tanto fragmentação por microetapa quanto continuidade indefinida entre entregas significativas e interrupções por saturação. A identificação preventiva do ponto seguro de troca é responsabilidade do agente; a disponibilidade de telemetria exata depende da ferramenta. A regra normativa candidata está em [docs 07](../docs/07-IA-NO-METODO.md#cont-001--continuidade-por-blocos-de-trabalho). Reforçar também a [nomenclatura humanizada (NOM-001)](../docs/08-APLICACAO-E-EVOLUCAO.md#nom-001--nomenclatura-humanizada): nome descritivo primeiro, IDs complementares quando úteis ou obrigatórios, abrangência transversal, revisão e correção preventiva antes da entrega. Preservar contratos e nomes históricos; não renomear automaticamente. Não alterar consumidores, ambientes, pins externos, releases nem gates existentes. Não importar casos de outros projetos (ISO-001).
+Refinar a continuidade homologada na ORB-EVO-001/05, preservando a decisão histórica e evitando tanto fragmentação por microetapa quanto continuidade indefinida entre entregas significativas e interrupções por saturação. A identificação preventiva do ponto seguro de troca é responsabilidade do agente; a disponibilidade de telemetria exata depende da ferramenta. A regra normativa está em [docs 07](../docs/07-IA-NO-METODO.md#cont-001--continuidade-por-blocos-de-trabalho). Reforçar também a [nomenclatura humanizada (NOM-001)](../docs/08-APLICACAO-E-EVOLUCAO.md#nom-001--nomenclatura-humanizada): nome descritivo primeiro, IDs complementares quando úteis ou obrigatórios, abrangência transversal, revisão e correção preventiva antes da entrega. Preservar contratos e nomes históricos; não renomear automaticamente. Não alterar consumidores, ambientes, pins externos, releases nem gates existentes. Não importar casos de outros projetos (ISO-001).
 
 ## Plano e critérios de aceite
 
 1. Reconciliar regra canônica, contrato, AGENTS, fluxo, anti-padrões, templates e acompanhamento.
 2. Revisar cenários fictícios de continuidade e nomenclatura e coerência documental; distinguir verificação textual de teste real de agente.
-3. Submeter candidato à homologação humana e integrar somente com autorização. Após integração, reconciliar o estado sem presumir adoção externa.
+3. Homologação humana e autorização de integração registradas. Conferir merge, revisão efetivamente integrada e consistência final; não presumir adoção externa.
 
 ## Cenários fictícios de decisão
 
@@ -40,4 +40,4 @@ Refinar a continuidade homologada na ORB-EVO-001/05, preservando a decisão hist
 | Sigla reconhecível ou número de versão necessário | Manter quando pertinente ao público e à rastreabilidade. |
 | Próximo chat de continuação | Título que comunica o bloco de trabalho; ID opcional secundário. |
 
-Os cenários são critérios de revisão documental; não são resultados empíricos de agentes. A regra substitui a orientação de unidade única por iniciativa somente quando homologada e integrada. Os registros históricos da ORB-EVO-001 não são reescritos.
+Os 18 cenários são critérios de revisão documental; não são resultados empíricos de agentes. A conferência da revisão aceita registrou 10/10 verificações de consistência documental. A regra substitui a orientação de unidade única por iniciativa somente quando homologada e integrada. Os registros históricos da ORB-EVO-001 não são reescritos.
